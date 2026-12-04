@@ -8,3 +8,5 @@ Materials chemist at the University of Sheffield. I build tools that ask whether
 - **[Völva](https://github.com/SuperBladesman/Volva)**: crystallite size and microstrain from powder X-ray diffraction line broadening, by six methods.
 
 FIZ Karlsruhe has deleted, or is deleting, 141 entries from the Inorganic Crystal Structure Database as a result of my reports.
+
+**How I build:** a human-led collaboration. I design, test and validate; an AI coding assistant helps write the code, and nothing merges until validation passes.
